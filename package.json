@@ -1,0 +1,41 @@
+{
+  "name": "wdk-protocol-swap-jupiter-solana",
+  "version": "1.0.0-beta.1",
+  "description": "WDK module to make Solana wallets interact with the Jupiter swap protocol.",
+  "keywords": ["wdk", "protocol", "swap", "jupiter", "solana", "dex"],
+  "author": "Patrick Oduro <oduro.kwabena.patrick@gmail.com>",
+  "license": "Apache-2.0",
+  "main": "index.js",
+  "type": "module",
+  "types": "./types",
+  "scripts": {
+    "test": "brittle tests/*.test.js",
+    "lint": "standard",
+    "lint:fix": "standard --fix"
+  },
+  "dependencies": {
+    "@tetherto/wdk-wallet": "^1.0.0-beta.1",
+    "bare-node-runtime": "^1.1.4"
+  },
+  "devDependencies": {
+    "brittle": "^3.7.0",
+    "standard": "^17.1.2",
+    "typescript": "^5.8.3"
+  },
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "bare": "./bare.js",
+      "default": "./index.js"
+    },
+    "./package": {
+      "default": "./package.json"
+    }
+  },
+  "standard": {
+    "ignore": [
+      "bare.js",
+      "tests/**/*.js"
+    ]
+  }
+}
